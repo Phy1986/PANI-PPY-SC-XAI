@@ -1,0 +1,39 @@
+{
+  "analysis_version": "2026-12-12-v1",
+  "imputed_sha256": "50b3e9a246b2bf6b5819b1db8e3b48f8561a1c9f85e72b8167c67bea98a06192",
+  "ids_sha256": "2a7e3d32b693c2c4defe2260fb4ea7d87fa32b49aac4e028921a2d8b1a90ca5b",
+  "shap_approximate": true,
+  "pdp_background": "setting",
+  "support_min_n": 4,
+  "bootstrap_seed_start": 1000,
+  "sklearn": "1.8.0",
+  "shap": "0.51.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "model_parameters": {
+    "learning_rate": 0.15,
+    "max_depth": 4,
+    "max_features": 0.7,
+    "min_samples_leaf": 5,
+    "n_estimators": 300,
+    "subsample": 0.8
+  },
+  "pdp_grid": "{(('OMR', 'Electrolyteclass'), 'Aniline'): ([0.82, 1.4, 2.0, 3.53], ['acidic', 'neutral', 'alkaline']), (('OMR', 'Electrolyteclass'), 'Pyrrole'): ([1.0, 1.075, 2.0, 3.0], ['acidic', 'neutral', 'alkaline']), (('SSA', 'CD'), 'Aniline'): ([17.87, 36.3, 67.9, 154.0, 234.0], [0.3, 1, 2, 4, 10, 20]), (('SSA', 'CD'), 'Pyrrole'): ([17.6, 35.2, 62.5, 103.4, 287.0], [0.5, 1, 2, 4, 8, 20]), (('OMR', 'SSA'), 'Aniline'): ([0.82, 1.4, 2.0, 3.53], [17.87, 36.3, 67.9, 154.0, 234.0]), (('OMR', 'SSA'), 'Pyrrole'): ([1.0, 1.075, 2.0, 3.0], [17.6, 35.2, 62.5, 103.4, 287.0])}",
+  "features": [
+    "OMR",
+    "SSA",
+    "AMR",
+    "BR",
+    "CR",
+    "ACN",
+    "Molarity",
+    "PW",
+    "CD",
+    "Monomer",
+    "Dopant",
+    "Template",
+    "Oxidant",
+    "Electrolyteclass",
+    "Configuration"
+  ]
+}

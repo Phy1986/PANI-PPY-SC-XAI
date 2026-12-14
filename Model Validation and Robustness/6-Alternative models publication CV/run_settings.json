@@ -1,0 +1,15 @@
+{
+  "input_imputed": "DatasetIPMM3.xlsx",
+  "input_ids": "CuratedDatasetwithIDs.xlsx",
+  "imputed_sha256": "50b3e9a246b2bf6b5819b1db8e3b48f8561a1c9f85e72b8167c67bea98a06192",
+  "ids_sha256": "2a7e3d32b693c2c4defe2260fb4ea7d87fa32b49aac4e028921a2d8b1a90ca5b",
+  "sklearn_version": "1.8.0",
+  "pandas_version": "2.2.3",
+  "numpy_version": "2.3.5",
+  "scheme": "publication",
+  "n_folds": 5,
+  "repeats": 2,
+  "category_mode": "all",
+  "max_gbm_configurations": null,
+  "model_seed": 42
+}
